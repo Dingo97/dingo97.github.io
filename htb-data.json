@@ -1,18 +1,24 @@
 {
-  "updated": "2026-12-24T12:58:36.608Z",
+  "updated": "2026-12-25T12:51:47.886Z",
   "profile": {
     "username": "Dingooo",
     "rank": "Hacker",
     "nextRank": "Pro Hacker",
     "rankProgress": 0,
-    "points": 27,
-    "ranking": 950,
-    "userOwns": 40,
-    "systemOwns": 30,
+    "points": 45,
+    "ranking": 937,
+    "userOwns": 41,
+    "systemOwns": 31,
     "country": "IT",
     "joinedDate": "2019-02-26"
   },
   "recentMachines": [
+    {
+      "name": "Handler",
+      "os": "windows",
+      "difficulty": "insane",
+      "date": "2026-12-24T15:30:49.000Z"
+    },
     {
       "name": "DarkTrust",
       "os": "windows",
@@ -66,12 +72,6 @@
       "os": "linux",
       "difficulty": "medium",
       "date": "2026-03-15T10:32:28.000Z"
-    },
-    {
-      "name": "CCTV",
-      "os": "linux",
-      "difficulty": "easy",
-      "date": "2026-03-08T16:44:22.000Z"
     }
   ],
   "recentChallenges": [
