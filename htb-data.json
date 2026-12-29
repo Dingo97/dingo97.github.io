@@ -1,18 +1,24 @@
 {
-  "updated": "2026-12-28T15:10:52.488Z",
+  "updated": "2026-12-29T14:16:12.555Z",
   "profile": {
     "username": "Dingooo",
     "rank": "Hacker",
     "nextRank": "Pro Hacker",
     "rankProgress": 0,
-    "points": 45,
-    "ranking": 954,
-    "userOwns": 41,
-    "systemOwns": 31,
+    "points": 62,
+    "ranking": 933,
+    "userOwns": 42,
+    "systemOwns": 32,
     "country": "IT",
     "joinedDate": "2019-02-26"
   },
   "recentMachines": [
+    {
+      "name": "Layover",
+      "os": "linux",
+      "difficulty": "medium",
+      "date": "2026-12-28T16:00:37.000Z"
+    },
     {
       "name": "Handler",
       "os": "windows",
@@ -66,12 +72,6 @@
       "os": "linux",
       "difficulty": "easy",
       "date": "2026-03-24T21:07:11.000Z"
-    },
-    {
-      "name": "VariaType",
-      "os": "linux",
-      "difficulty": "medium",
-      "date": "2026-03-15T10:32:28.000Z"
     }
   ],
   "recentChallenges": [
