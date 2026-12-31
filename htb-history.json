@@ -1199,6 +1199,17 @@
         "ranking": 933,
         "points": 62
       }
+    },
+    {
+      "date": "2026-12-31",
+      "recordedAt": "2026-12-31T13:41:54.750Z",
+      "profile": {
+        "rank": "Hacker",
+        "userOwns": 42,
+        "systemOwns": 32,
+        "ranking": 939,
+        "points": 62
+      }
     }
   ]
 }
